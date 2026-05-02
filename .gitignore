@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Agent / local install helpers (not project source)
+.cache-home/
+.npm-cache/
+.tmp/
